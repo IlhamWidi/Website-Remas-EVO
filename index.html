@@ -1,0 +1,1108 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>REMAS AN-NUR | Remaja Masjid AN-NUR GKA 1</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Montserrat:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- AOS Animation -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: {
+                            50: '#f0fdf4',
+                            100: '#dcfce7',
+                            200: '#bbf7d0',
+                            300: '#86efac',
+                            400: '#4ade80',
+                            500: '#22c55e',
+                            600: '#16a34a',
+                            700: '#15803d',
+                            800: '#166534',
+                            900: '#14532d',
+                            950: '#052e16',
+                        },
+                        secondary: {
+                            50: '#f6f6f6',
+                            100: '#e7e7e7',
+                            200: '#d1d1d1',
+                            300: '#b0b0b0',
+                            400: '#888888',
+                            500: '#6d6d6d',
+                            600: '#5d5d5d',
+                            700: '#4f4f4f',
+                            800: '#454545',
+                            900: '#3d3d3d',
+                            950: '#171717',
+                        }
+                    },
+                    fontFamily: {
+                        'poppins': ['Poppins', 'sans-serif'],
+                        'montserrat': ['Montserrat', 'sans-serif']
+                    },
+                    animation: {
+                        'float': 'float 6s ease-in-out infinite',
+                        'pulse-slow': 'pulse 4s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+                        'bounce-slow': 'bounce 3s infinite',
+                    },
+                    keyframes: {
+                        float: {
+                            '0%, 100%': { transform: 'translateY(0)' },
+                            '50%': { transform: 'translateY(-10px)' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="font-poppins bg-gradient-to-br from-primary-900 to-primary-950 text-white min-h-screen">
+    <!-- Particles Background -->
+    <div id="particles-js" class="fixed inset-0 -z-10"></div>
+
+    <!-- Header Navbar -->
+    <header class="fixed top-0 left-0 right-0 z-50">
+        <nav class="backdrop-blur-md bg-white/10 border-b border-white/10 shadow-lg transition-all duration-300">
+            <div class="container mx-auto px-4 py-3">
+                <div class="flex justify-between items-center">
+                    <a href="index.html" class="flex items-center space-x-3">
+                        <div class="w-12 h-12 rounded-full bg-white/10 backdrop-blur-md flex items-center justify-center">
+                            <img src="assets/images/logo.png" alt="Logo REMAS AN-NUR" class="w-10 h-10 object-contain">
+                        </div>
+                        <div class="text-left">
+                            <div class="text-lg font-bold text-white">REMAS AN-NUR</div>
+                            <div class="text-xs text-primary-300">Remaja Masjid GKA 1</div>
+                        </div>
+                    </a>
+                    
+                    <!-- Desktop Menu -->
+                    <div class="hidden lg:flex items-center space-x-1">
+                        <a href="#beranda" class="px-4 py-2 rounded-lg text-white hover:text-primary-300 hover:bg-white/5 transition-all">Beranda</a>
+                        <a href="#tentang" class="px-4 py-2 rounded-lg text-white hover:text-primary-300 hover:bg-white/5 transition-all">Tentang</a>
+                        <a href="#departemen" class="px-4 py-2 rounded-lg text-white hover:text-primary-300 hover:bg-white/5 transition-all relative group">
+                            Departemen
+                            <i class="fas fa-chevron-down text-xs ml-1"></i>
+                            <!-- Dropdown Menu -->
+                            <div class="absolute left-0 mt-2 w-64 rounded-xl bg-white/10 backdrop-blur-md border border-white/10 shadow-xl p-2 hidden group-hover:block">
+                                <a href="departemen/sosial.html" class="block px-4 py-2 text-white hover:bg-primary-600/30 rounded-lg transition-all">
+                                    <div class="font-medium">Departemen Sosial</div>
+                                    <div class="text-xs text-gray-300">Bakti sosial & kemanusiaan</div>
+                                </a>
+                                <a href="departemen/agama.html" class="block px-4 py-2 text-white hover:bg-primary-600/30 rounded-lg transition-all">
+                                    <div class="font-medium">Departemen Agama</div>
+                                    <div class="text-xs text-gray-300">Kajian & kegiatan keagamaan</div>
+                                </a>
+                                <a href="departemen/kominfo.html" class="block px-4 py-2 text-white hover:bg-primary-600/30 rounded-lg transition-all">
+                                    <div class="font-medium">Departemen Kominfo</div>
+                                    <div class="text-xs text-gray-300">Media & informasi</div>
+                                </a>
+                                <a href="departemen/kwu.html" class="block px-4 py-2 text-white hover:bg-primary-600/30 rounded-lg transition-all">
+                                    <div class="font-medium">Departemen Kewirausahaan</div>
+                                    <div class="text-xs text-gray-300">Bisnis & ekonomi kreatif</div>
+                                </a>
+                                <a href="departemen/senibudaya.html" class="block px-4 py-2 text-white hover:bg-primary-600/30 rounded-lg transition-all">
+                                    <div class="font-medium">Departemen Seni & Olahraga</div>
+                                    <div class="text-xs text-gray-300">Kreativitas & kesehatan</div>
+                                </a>
+                            </div>
+                        </a>
+                        <a href="#acara" class="px-4 py-2 rounded-lg text-white hover:text-primary-300 hover:bg-white/5 transition-all">Acara</a>
+                        <a href="#galeri" class="px-4 py-2 rounded-lg text-white hover:text-primary-300 hover:bg-white/5 transition-all">Galeri</a>
+                        <a href="#kontak" class="px-4 py-2 rounded-lg text-white hover:text-primary-300 hover:bg-white/5 transition-all">Kontak</a>
+                        <a href="#" class="ml-2 px-6 py-2 bg-primary-600 hover:bg-primary-700 text-white rounded-full transition-all shadow-lg hover:shadow-primary-500/20">Gabung Sekarang</a>
+                    </div>
+
+                    <!-- Mobile Menu Button -->
+                    <button id="mobile-menu-button" class="lg:hidden text-white text-2xl focus:outline-none">
+                        <i class="fas fa-bars"></i>
+                    </button>
+                </div>
+
+                <!-- Mobile Menu -->
+                <div id="mobile-menu" class="lg:hidden mt-4 pb-4 hidden">
+                    <div class="flex flex-col space-y-2">
+                        <a href="#beranda" class="px-4 py-2 rounded-lg text-white hover:bg-white/10 transition-all">Beranda</a>
+                        <a href="#tentang" class="px-4 py-2 rounded-lg text-white hover:bg-white/10 transition-all">Tentang</a>
+                        
+                        <!-- Mobile Departemen Dropdown -->
+                        <div class="relative">
+                            <button id="mobile-dept-button" class="w-full text-left px-4 py-2 rounded-lg text-white hover:bg-white/10 transition-all flex justify-between items-center">
+                                <span>Departemen</span>
+                                <i id="mobile-dept-icon" class="fas fa-chevron-down text-xs"></i>
+                            </button>
+                            <div id="mobile-dept-menu" class="hidden mt-1 rounded-lg bg-white/5 p-2">
+                                <a href="departemen/sosial.html" class="block px-4 py-2 text-white hover:bg-white/10 rounded-lg transition-all">Departemen Sosial</a>
+                                <a href="departemen/agama.html" class="block px-4 py-2 text-white hover:bg-white/10 rounded-lg transition-all">Departemen Agama</a>
+                                <a href="departemen/kominfo.html" class="block px-4 py-2 text-white hover:bg-white/10 rounded-lg transition-all">Departemen Kominfo</a>
+                                <a href="departemen/kwu.html" class="block px-4 py-2 text-white hover:bg-white/10 rounded-lg transition-all">Departemen Kewirausahaan</a>
+                                <a href="departemen/senibudaya.html" class="block px-4 py-2 text-white hover:bg-white/10 rounded-lg transition-all">Departemen Seni & Olahraga</a>
+                            </div>
+                        </div>
+                        
+                        <a href="#acara" class="px-4 py-2 rounded-lg text-white hover:bg-white/10 transition-all">Acara</a>
+                        <a href="#galeri" class="px-4 py-2 rounded-lg text-white hover:bg-white/10 transition-all">Galeri</a>
+                        <a href="#kontak" class="px-4 py-2 rounded-lg text-white hover:bg-white/10 transition-all">Kontak</a>
+                        <a href="#" class="px-4 py-2 bg-primary-600 hover:bg-primary-700 text-white rounded-lg transition-all text-center mt-2">Gabung Sekarang</a>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Section -->
+        <section id="beranda" class="pt-32 pb-24 lg:pt-40 lg:pb-32 relative overflow-hidden">
+            <div class="container mx-auto px-4">
+                <div class="flex flex-col lg:flex-row items-center">
+                    <div class="lg:w-1/2 mb-12 lg:mb-0" data-aos="fade-right" data-aos-duration="1000">
+                        <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold mb-6 leading-tight">
+                            <span class="text-transparent bg-clip-text bg-gradient-to-r from-primary-300 to-primary-500">REMAJA MASJID</span>
+                            <span class="block">AN-NUR GKA 1</span>
+                        </h1>
+                        <p class="text-xl text-gray-300 mb-8 max-w-xl">
+                            Wadah kreativitas dan pembinaan generasi muda muslim yang berilmu, berakhlak, dan berkontribusi untuk umat dan masyarakat.
+                        </p>
+                        <div class="flex flex-wrap gap-4">
+                            <a href="#tentang" class="px-8 py-3 bg-primary-600 hover:bg-primary-700 text-white rounded-full shadow-lg hover:shadow-primary-600/30 transition-all">
+                                Jelajahi
+                            </a>
+                            <a href="#kontak" class="px-8 py-3 bg-white/10 hover:bg-white/20 text-white rounded-full border border-white/20 transition-all">
+                                Hubungi Kami
+                            </a>
+                        </div>
+                    </div>
+                    <div class="lg:w-1/2 relative" data-aos="fade-left" data-aos-duration="1000" data-aos-delay="300">
+                        <div class="relative z-10 backdrop-blur-xl bg-white/5 rounded-3xl p-4 border border-white/10 shadow-2xl overflow-hidden">
+                            <img src="assets/images/hero-image.jpg" alt="REMAS AN-NUR" class="w-full h-auto rounded-2xl">
+                            <!-- Highlight effects -->
+                            <div class="absolute -top-20 -right-20 w-40 h-40 bg-primary-500 rounded-full blur-3xl opacity-20"></div>
+                            <div class="absolute -bottom-20 -left-20 w-40 h-40 bg-primary-600 rounded-full blur-3xl opacity-20"></div>
+                        </div>
+                        <!-- Floating elements -->
+                        <div class="absolute top-10 -left-10 w-20 h-20 bg-primary-500/30 rounded-full animate-float blur-xl"></div>
+                        <div class="absolute bottom-10 right-10 w-16 h-16 bg-primary-400/20 rounded-full animate-float blur-xl" style="animation-delay: 1s;"></div>
+                        <div class="absolute top-1/2 right-0 w-12 h-12 bg-primary-300/20 rounded-full animate-float blur-lg" style="animation-delay: 2s;"></div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Background decorations -->
+            <div class="absolute top-0 left-0 w-full h-full overflow-hidden -z-10">
+                <div class="absolute top-10 right-[10%] w-64 h-64 bg-primary-500 rounded-full mix-blend-multiply filter blur-5xl opacity-20 animate-pulse-slow"></div>
+                <div class="absolute bottom-40 left-[15%] w-72 h-72 bg-primary-700 rounded-full mix-blend-multiply filter blur-5xl opacity-20 animate-pulse-slow" style="animation-delay: 2s;"></div>
+            </div>
+        </section>
+
+        <!-- What is REMAS Section -->
+        <section id="tentang" class="py-24 relative">
+            <div class="container mx-auto px-4">
+                <div class="text-center mb-16" data-aos="fade-up">
+                    <h2 class="text-3xl font-bold text-primary-300 mb-4">Tentang REMAS AN-NUR</h2>
+                    <p class="text-lg text-gray-300 max-w-3xl mx-auto">Mengenal lebih dekat organisasi remaja masjid yang menginspirasi perubahan dan pengembangan potensi pemuda muslim.</p>
+                </div>
+
+                <div class="flex flex-col lg:flex-row gap-12 items-center">
+                    <div class="lg:w-2/5" data-aos="fade-right">
+                        <div class="backdrop-blur-xl bg-white/5 rounded-3xl p-6 border border-white/10 shadow-xl relative overflow-hidden">
+                            <img src="assets/images/history-image.png" alt="Kegiatan REMAS" class="w-full h-auto rounded-2xl">
+                            <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent rounded-3xl flex items-end">
+                                <div class="p-6">
+                                    <div class="text-primary-300 font-medium mb-1">#GenerasiIslami</div>
+                                    <div class="text-xl font-bold text-white">Bersama Membangun Masa Depan</div>
+                                </div>
+                            </div>
+                            <!-- Glow effects -->
+                            <div class="absolute -bottom-10 -right-10 w-40 h-40 bg-primary-500/30 rounded-full blur-3xl"></div>
+                        </div>
+                    </div>
+                    <div class="lg:w-3/5" data-aos="fade-left" data-aos-delay="200">
+                        <h3 class="text-2xl font-bold text-white mb-4">Sejarah Singkat</h3>
+                        <p class="text-gray-300 mb-6">
+                            REMAS AN-NUR didirikan pada tahun 2019 oleh sekelompok pemuda yang memiliki visi menjadikan masjid sebagai pusat pembinaan generasi muslim yang unggul. Berawal dari kegiatan kecil yang hanya diikuti oleh beberapa remaja di sekitar Masjid AN-NUR GKA 1, kini REMAS telah berkembang menjadi organisasi yang solid dengan ratusan anggota aktif.
+                        </p>
+                        <p class="text-gray-300 mb-8">
+                            Perjalanan panjang selama hampir dua dekade telah menjadikan REMAS AN-NUR sebagai wadah pengembangan bakat, kepemimpinan, dan spiritualitas yang melahirkan generasi muslim yang tangguh dan berkontribusi positif bagi masyarakat dan umat.
+                        </p>
+                        
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
+                            <div class="backdrop-blur-md bg-white/5 rounded-xl p-5 border border-white/10">
+                                <h4 class="text-xl font-semibold text-primary-300 mb-2">Visi</h4>
+                                <p class="text-gray-300">Menjadi organisasi remaja masjid yang unggul dalam membina generasi muda muslim yang berilmu, berakhlak, dan bermanfaat bagi umat.</p>
+                            </div>
+                            <div class="backdrop-blur-md bg-white/5 rounded-xl p-5 border border-white/10">
+                                <h4 class="text-xl font-semibold text-primary-300 mb-2">Misi</h4>
+                                <ul class="text-gray-300 space-y-1 list-disc pl-5">
+                                    <li>Meningkatkan pemahaman dan pengamalan nilai-nilai Islam</li>
+                                    <li>Mengembangkan potensi dan kreativitas remaja muslim</li>
+                                    <li>Membangun jiwa kepemimpinan dan tanggung jawab sosial</li>
+                                    <li>Berkontribusi dalam pembangunan masyarakat madani</li>
+                                </ul>
+                            </div>
+                        </div>
+                        
+                        <div class="flex flex-wrap gap-6">
+                            <div class="flex items-center gap-3">
+                                <div class="w-12 h-12 rounded-full bg-primary-700/30 flex items-center justify-center flex-shrink-0">
+                                    <i class="fas fa-users text-primary-300 text-xl"></i>
+                                </div>
+                                <div>
+                                    <div class="text-2xl font-bold text-white">50+</div>
+                                    <div class="text-sm text-gray-400">Anggota Aktif</div>
+                                </div>
+                            </div>
+                            <div class="flex items-center gap-3">
+                                <div class="w-12 h-12 rounded-full bg-primary-700/30 flex items-center justify-center flex-shrink-0">
+                                    <i class="fas fa-calendar-check text-primary-300 text-xl"></i>
+                                </div>
+                                <div>
+                                    <div class="text-2xl font-bold text-white">20+</div>
+                                    <div class="text-sm text-gray-400">Kegiatan Tahunan</div>
+                                </div>
+                            </div>
+                            <div class="flex items-center gap-3">
+                                <div class="w-12 h-12 rounded-full bg-primary-700/30 flex items-center justify-center flex-shrink-0">
+                                    <i class="fas fa-handshake text-primary-300 text-xl"></i>
+                                </div>
+                                <div>
+                                    <div class="text-2xl font-bold text-white">15+</div>
+                                    <div class="text-sm text-gray-400">Kemitraan</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Benefits Section -->
+        <section class="py-24 bg-primary-900/50 backdrop-blur-md relative">
+            <div class="container mx-auto px-4">
+                <div class="text-center mb-16" data-aos="fade-up">
+                    <h2 class="text-3xl font-bold text-primary-300 mb-4">Mengapa Bergabung?</h2>
+                    <p class="text-lg text-gray-300 max-w-3xl mx-auto">REMAS AN-NUR menawarkan berbagai keuntungan dan pengalaman berharga yang akan mengembangkan potensi dan keterampilan Anda.</p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- Benefit Card 1 -->
+                    <div class="backdrop-blur-md bg-white/5 rounded-2xl p-6 border border-white/10 shadow-lg transform hover:scale-105 transition-all duration-300" data-aos="fade-up" data-aos-delay="100">
+                        <div class="w-16 h-16 bg-primary-600/20 rounded-2xl flex items-center justify-center mb-6">
+                            <i class="fas fa-comment-dots text-primary-300 text-3xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-white mb-3">Public Speaking</h3>
+                        <p class="text-gray-300 mb-4">Mengembangkan kemampuan berbicara di depan umum melalui berbagai kegiatan seperti ceramah, MC, presentasi, dan diskusi kelompok.</p>
+                        <ul class="text-gray-400 space-y-2">
+                            <li class="flex items-start">
+                                <i class="fas fa-check-circle text-primary-400 mt-1 mr-2"></i>
+                                <span>Teknik pidato & presentasi</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check-circle text-primary-400 mt-1 mr-2"></i>
+                                <span>Mengatasi kecemasan bicara</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check-circle text-primary-400 mt-1 mr-2"></i>
+                                <span>Menjadi MC acara islami</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Benefit Card 2 -->
+                    <div class="backdrop-blur-md bg-white/5 rounded-2xl p-6 border border-white/10 shadow-lg transform hover:scale-105 transition-all duration-300" data-aos="fade-up" data-aos-delay="200">
+                        <div class="w-16 h-16 bg-primary-600/20 rounded-2xl flex items-center justify-center mb-6">
+                            <i class="fas fa-lightbulb text-primary-300 text-3xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-white mb-3">Leadership</h3>
+                        <p class="text-gray-300 mb-4">Membangun jiwa kepemimpinan melalui tanggung jawab organisasi, manajemen proyek, dan pengambilan keputusan.</p>
+                        <ul class="text-gray-400 space-y-2">
+                            <li class="flex items-start">
+                                <i class="fas fa-check-circle text-primary-400 mt-1 mr-2"></i>
+                                <span>Manajemen tim & proyek</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check-circle text-primary-400 mt-1 mr-2"></i>
+                                <span>Problem solving & decision making</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check-circle text-primary-400 mt-1 mr-2"></i>
+                                <span>Pengembangan karakter islami</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Benefit Card 3 -->
+                    <div class="backdrop-blur-md bg-white/5 rounded-2xl p-6 border border-white/10 shadow-lg transform hover:scale-105 transition-all duration-300" data-aos="fade-up" data-aos-delay="300">
+                        <div class="w-16 h-16 bg-primary-600/20 rounded-2xl flex items-center justify-center mb-6">
+                            <i class="fas fa-video text-primary-300 text-3xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-white mb-3">Videografi</h3>
+                        <p class="text-gray-300 mb-4">Mempelajari seni pembuatan video dari konsep hingga editing, untuk dokumentasi kegiatan dan konten dakwah digital.</p>
+                        <ul class="text-gray-400 space-y-2">
+                            <li class="flex items-start">
+                                <i class="fas fa-check-circle text-primary-400 mt-1 mr-2"></i>
+                                <span>Teknik shooting & editing</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check-circle text-primary-400 mt-1 mr-2"></i>
+                                <span>Pembuatan konten islami</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check-circle text-primary-400 mt-1 mr-2"></i>
+                                <span>Digital storytelling</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Benefit Card 4 -->
+                    <div class="backdrop-blur-md bg-white/5 rounded-2xl p-6 border border-white/10 shadow-lg transform hover:scale-105 transition-all duration-300" data-aos="fade-up" data-aos-delay="400">
+                        <div class="w-16 h-16 bg-primary-600/20 rounded-2xl flex items-center justify-center mb-6">
+                            <i class="fas fa-store text-primary-300 text-3xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-white mb-3">Kewirausahaan</h3>
+                        <p class="text-gray-300 mb-4">Mengembangkan jiwa wirausaha melalui proyek-proyek bisnis islami, manajemen keuangan, dan inovasi produk.</p>
+                        <ul class="text-gray-400 space-y-2">
+                            <li class="flex items-start">
+                                <i class="fas fa-check-circle text-primary-400 mt-1 mr-2"></i>
+                                <span>Dasar-dasar bisnis syariah</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check-circle text-primary-400 mt-1 mr-2"></i>
+                                <span>Pemasaran digital</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check-circle text-primary-400 mt-1 mr-2"></i>
+                                <span>Manajemen event & bazar</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Benefit Card 5 -->
+                    <div class="backdrop-blur-md bg-white/5 rounded-2xl p-6 border border-white/10 shadow-lg transform hover:scale-105 transition-all duration-300" data-aos="fade-up" data-aos-delay="500">
+                        <div class="w-16 h-16 bg-primary-600/20 rounded-2xl flex items-center justify-center mb-6">
+                            <i class="fas fa-book-open text-primary-300 text-3xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-white mb-3">Pengetahuan Agama</h3>
+                        <p class="text-gray-300 mb-4">Memperdalam pemahaman agama Islam melalui kajian rutin, diskusi, dan mentoring yang dibimbing oleh ustadz berpengalaman.</p>
+                        <ul class="text-gray-400 space-y-2">
+                            <li class="flex items-start">
+                                <i class="fas fa-check-circle text-primary-400 mt-1 mr-2"></i>
+                                <span>Kajian kitab & hadits</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check-circle text-primary-400 mt-1 mr-2"></i>
+                                <span>Tahsin & tahfidz Al-Qur'an</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check-circle text-primary-400 mt-1 mr-2"></i>
+                                <span>Fiqih kontemporer</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Benefit Card 6 -->
+                    <div class="backdrop-blur-md bg-white/5 rounded-2xl p-6 border border-white/10 shadow-lg transform hover:scale-105 transition-all duration-300" data-aos="fade-up" data-aos-delay="600">
+                        <div class="w-16 h-16 bg-primary-600/20 rounded-2xl flex items-center justify-center mb-6">
+                            <i class="fas fa-hands-helping text-primary-300 text-3xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-white mb-3">Jejaring Sosial</h3>
+                        <p class="text-gray-300 mb-4">Membangun relasi dan pertemanan dengan sesama remaja muslim, tokoh masyarakat, dan organisasi Islam lainnya.</p>
+                        <ul class="text-gray-400 space-y-2">
+                            <li class="flex items-start">
+                                <i class="fas fa-check-circle text-primary-400 mt-1 mr-2"></i>
+                                <span>Kolaborasi antar organisasi</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check-circle text-primary-400 mt-1 mr-2"></i>
+                                <span>Mentoring dari profesional</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check-circle text-primary-400 mt-1 mr-2"></i>
+                                <span>Akses ke komunitas alumni</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="text-center mt-16">
+                    <a href="#" class="inline-block px-8 py-3 bg-primary-600 hover:bg-primary-700 text-white rounded-full shadow-lg hover:shadow-primary-600/30 transition-all" data-aos="fade-up">
+                        Gabung dan Rasakan Manfaatnya
+                    </a>
+                </div>
+            </div>
+            
+            <!-- Background decorations -->
+            <div class="absolute top-0 left-0 w-full h-full overflow-hidden -z-10">
+                <div class="absolute top-20 left-[10%] w-80 h-80 bg-primary-700 rounded-full mix-blend-multiply filter blur-5xl opacity-10 animate-pulse-slow"></div>
+                <div class="absolute bottom-20 right-[10%] w-80 h-80 bg-primary-800 rounded-full mix-blend-multiply filter blur-5xl opacity-10 animate-pulse-slow" style="animation-delay: 1s;"></div>
+            </div>
+        </section>
+
+        <!-- Departments Section -->
+        <section id="departemen" class="py-24 relative">
+            <div class="container mx-auto px-4">
+                <div class="text-center mb-16" data-aos="fade-up">
+                    <h2 class="text-3xl font-bold text-primary-300 mb-4">Departemen REMAS AN-NUR</h2>
+                    <p class="text-lg text-gray-300 max-w-3xl mx-auto">REMAS AN-NUR memiliki 5 departemen utama yang menjadi pilar penggerak berbagai program dan kegiatan.</p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- Departemen Sosial -->
+                    <div class="backdrop-blur-md bg-white/5 rounded-2xl overflow-hidden border border-white/10 shadow-lg group" data-aos="fade-up" data-aos-delay="100">
+                        <div class="h-48 bg-gradient-to-br from-primary-700 to-primary-900 relative overflow-hidden">
+                            <img src="assets/images/departemen/sosial.jpg" alt="Departemen Sosial" class="w-full h-full object-cover opacity-50 group-hover:opacity-70 transition-opacity">
+                            <div class="absolute inset-0 flex items-center justify-center">
+                                <div class="w-20 h-20 bg-black/30 backdrop-blur-sm rounded-full flex items-center justify-center">
+                                    <i class="fas fa-hands-helping text-3xl text-primary-300"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold text-white mb-3">Departemen Sosial</h3>
+                            <p class="text-gray-300 mb-4">Fokus pada kegiatan bakti sosial, santunan, dan penggalangan bantuan untuk masyarakat yang membutuhkan.</p>
+                            <div class="mb-4">
+                                <div class="text-sm font-medium text-primary-300 mb-2">Program Unggulan:</div>
+                                <div class="flex flex-wrap gap-2">
+                                    <span class="px-3 py-1 bg-primary-900/50 text-primary-200 rounded-full text-xs">Ramadhan Camp</span>
+                                    <span class="px-3 py-1 bg-primary-900/50 text-primary-200 rounded-full text-xs">Takbir Keliling</span>
+                                    <span class="px-3 py-1 bg-primary-900/50 text-primary-200 rounded-full text-xs">Bakti Sosial</span>
+                                </div>
+                            </div>
+                            <a href="departemen/sosial.html" class="inline-block w-full px-4 py-2 bg-primary-600 hover:bg-primary-700 text-white rounded-lg text-center transition-colors">
+                                Selengkapnya
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Departemen Agama -->
+                    <div class="backdrop-blur-md bg-white/5 rounded-2xl overflow-hidden border border-white/10 shadow-lg group" data-aos="fade-up" data-aos-delay="200">
+                        <div class="h-48 bg-gradient-to-br from-primary-700 to-primary-900 relative overflow-hidden">
+                            <img src="assets/images/departemen/agama.jpg" alt="Departemen Agama" class="w-full h-full object-cover opacity-50 group-hover:opacity-70 transition-opacity">
+                            <div class="absolute inset-0 flex items-center justify-center">
+                                <div class="w-20 h-20 bg-black/30 backdrop-blur-sm rounded-full flex items-center justify-center">
+                                    <i class="fas fa-mosque text-3xl text-primary-300"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold text-white mb-3">Departemen Agama</h3>
+                            <p class="text-gray-300 mb-4">Menyelenggarakan kajian, ibadah bersama, dan program keagamaan untuk meningkatkan pemahaman Islam.</p>
+                            <div class="mb-4">
+                                <div class="text-sm font-medium text-primary-300 mb-2">Program Unggulan:</div>
+                                <div class="flex flex-wrap gap-2">
+                                    <span class="px-3 py-1 bg-primary-900/50 text-primary-200 rounded-full text-xs">Isra' Mi'raj</span>
+                                    <span class="px-3 py-1 bg-primary-900/50 text-primary-200 rounded-full text-xs">Maulid Nabi</span>
+                                    <span class="px-3 py-1 bg-primary-900/50 text-primary-200 rounded-full text-xs">Kajian Rutin</span>
+                                </div>
+                            </div>
+                            <a href="departemen/agama.html" class="inline-block w-full px-4 py-2 bg-primary-600 hover:bg-primary-700 text-white rounded-lg text-center transition-colors">
+                                Selengkapnya
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Departemen Kominfo -->
+                    <div class="backdrop-blur-md bg-white/5 rounded-2xl overflow-hidden border border-white/10 shadow-lg group" data-aos="fade-up" data-aos-delay="300">
+                        <div class="h-48 bg-gradient-to-br from-primary-700 to-primary-900 relative overflow-hidden">
+                            <img src="assets/images/departemen/kominfo.jpg" alt="Departemen Kominfo" class="w-full h-full object-cover opacity-50 group-hover:opacity-70 transition-opacity">
+                            <div class="absolute inset-0 flex items-center justify-center">
+                                <div class="w-20 h-20 bg-black/30 backdrop-blur-sm rounded-full flex items-center justify-center">
+                                    <i class="fas fa-bullhorn text-3xl text-primary-300"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold text-white mb-3">Departemen Kominfo</h3>
+                            <p class="text-gray-300 mb-4">Mengelola media informasi, publikasi kegiatan, dan konten dakwah digital di berbagai platform.</p>
+                            <div class="mb-4">
+                                <div class="text-sm font-medium text-primary-300 mb-2">Program Unggulan:</div>
+                                <div class="flex flex-wrap gap-2">
+                                    <span class="px-3 py-1 bg-primary-900/50 text-primary-200 rounded-full text-xs">Sahur on The Road</span>
+                                    <span class="px-3 py-1 bg-primary-900/50 text-primary-200 rounded-full text-xs">Media Partner</span>
+                                    <span class="px-3 py-1 bg-primary-900/50 text-primary-200 rounded-full text-xs">Konten Islami</span>
+                                </div>
+                            </div>
+                            <a href="departemen/kominfo.html" class="inline-block w-full px-4 py-2 bg-primary-600 hover:bg-primary-700 text-white rounded-lg text-center transition-colors">
+                                Selengkapnya
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Departemen Kewirausahaan -->
+<div class="backdrop-blur-md bg-white/5 rounded-2xl overflow-hidden border border-white/10 shadow-lg group" data-aos="fade-up" data-aos-delay="400">
+    <div class="h-48 bg-gradient-to-br from-primary-700 to-primary-900 relative overflow-hidden">
+        <img src="assets/images/departemen/kwu.jpg" alt="Departemen Kewirausahaan" class="w-full h-full object-cover opacity-50 group-hover:opacity-70 transition-opacity">
+        <div class="absolute inset-0 flex items-center justify-center">
+            <div class="w-20 h-20 bg-black/30 backdrop-blur-sm rounded-full flex items-center justify-center">
+                <i class="fas fa-chart-line text-3xl text-primary-300"></i>
+            </div>
+        </div>
+    </div>
+    <div class="p-6">
+        <h3 class="text-xl font-bold text-white mb-3">Departemen Kewirausahaan</h3>
+        <p class="text-gray-300 mb-4">Mengembangkan jiwa wirausaha anggota melalui kegiatan bisnis dan pelatihan kewirausahaan.</p>
+        <div class="mb-4">
+            <div class="text-sm font-medium text-primary-300 mb-2">Program Unggulan:</div>
+            <div class="flex flex-wrap gap-2">
+                <span class="px-3 py-1 bg-primary-900/50 text-primary-200 rounded-full text-xs">Karnaval Kreativitas</span>
+                <span class="px-3 py-1 bg-primary-900/50 text-primary-200 rounded-full text-xs">Zakat Idul Fitri</span>
+                <span class="px-3 py-1 bg-primary-900/50 text-primary-200 rounded-full text-xs">Bazar Islami</span>
+            </div>
+        </div>
+        <a href="departemen/kwu.html" class="inline-block w-full px-4 py-2 bg-primary-600 hover:bg-primary-700 text-white rounded-lg text-center transition-colors">
+            Selengkapnya
+        </a>
+    </div>
+</div>
+                    <!-- Departemen Seni & Olahraga -->
+                    <div class="backdrop-blur-md bg-white/5 rounded-2xl overflow-hidden border border-white/10 shadow-lg group" data-aos="fade-up" data-aos-delay="500">
+                        <div class="h-48 bg-gradient-to-br from-primary-700 to-primary-900 relative overflow-hidden">
+                            <img src="assets/images/departemen/senibudaya.jpg" alt="Departemen Seni & Olahraga" class="w-full h-full object-cover opacity-50 group-hover:opacity-70 transition-opacity">
+                            <div class="absolute inset-0 flex items-center justify-center">
+                                <div class="w-20 h-20 bg-black/30 backdrop-blur-sm rounded-full flex items-center justify-center">
+                                    <i class="fas fa-palette text-3xl text-primary-300"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold text-white mb-3">Departemen Seni & Olahraga</h3>
+                            <p class="text-gray-300 mb-4">Mengembangkan bakat seni islami dan menjaga kesehatan fisik melalui kegiatan olahraga rutin.</p>
+                            <div class="mb-4">
+                                <div class="text-sm font-medium text-primary-300 mb-2">Program Unggulan:</div>
+                                <div class="flex flex-wrap gap-2">
+                                    <span class="px-3 py-1 bg-primary-900/50 text-primary-200 rounded-full text-xs">Idul Adha</span>
+                                    <span class="px-3 py-1 bg-primary-900/50 text-primary-200 rounded-full text-xs">Remas Sehat</span>
+                                    <span class="px-3 py-1 bg-primary-900/50 text-primary-200 rounded-full text-xs">Banjari</span>
+                                </div>
+                            </div>
+                            <a href="departemen/senibudaya.html" class="inline-block w-full px-4 py-2 bg-primary-600 hover:bg-primary-700 text-white rounded-lg text-center transition-colors">
+                                Selengkapnya
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Departemen Highlight -->
+                    <div class="backdrop-blur-md bg-gradient-to-br from-primary-700/40 to-primary-900/40 rounded-2xl overflow-hidden border border-primary-600/30 shadow-lg lg:col-span-3 flex flex-col md:flex-row" data-aos="fade-up" data-aos-delay="600">
+                        <div class="md:w-1/3 p-8 flex items-center justify-center">
+                            <div class="text-center">
+                                <div class="w-24 h-24 mx-auto bg-primary-600/30 rounded-full flex items-center justify-center mb-4">
+                                    <i class="fas fa-users text-4xl text-primary-300"></i>
+                                </div>
+                                <h3 class="text-2xl font-bold text-white mb-2">Bergabung dengan Departemen</h3>
+                                <p class="text-gray-300">Pilih departemen yang sesuai dengan minat dan bakatmu</p>
+                            </div>
+                        </div>
+                        <div class="md:w-2/3 bg-black/20 p-8">
+                            <div class="text-xl font-semibold text-white mb-4">Keunggulan Bergabung dengan Departemen</div>
+                            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                                <div class="flex items-start">
+                                    <div class="w-10 h-10 bg-primary-700/30 rounded-full flex items-center justify-center flex-shrink-0 mr-3">
+                                        <i class="fas fa-star text-primary-300"></i>
+                                    </div>
+                                    <div>
+                                        <div class="font-medium text-white">Pengembangan Skill Spesifik</div>
+                                        <p class="text-sm text-gray-300">Kembangkan kemampuan sesuai minat</p>
+                                    </div>
+                                </div>
+                                <div class="flex items-start">
+                                    <div class="w-10 h-10 bg-primary-700/30 rounded-full flex items-center justify-center flex-shrink-0 mr-3">
+                                        <i class="fas fa-certificate text-primary-300"></i>
+                                    </div>
+                                    <div>
+                                        <div class="font-medium text-white">Pengalaman Organisasi</div>
+                                        <p class="text-sm text-gray-300">Belajar mengelola proyek & tim</p>
+                                    </div>
+                                </div>
+                                <div class="flex items-start">
+                                    <div class="w-10 h-10 bg-primary-700/30 rounded-full flex items-center justify-center flex-shrink-0 mr-3">
+                                        <i class="fas fa-handshake text-primary-300"></i>
+                                    </div>
+                                    <div>
+                                        <div class="font-medium text-white">Jaringan Lebih Luas</div>
+                                        <p class="text-sm text-gray-300">Koneksi dengan komunitas serupa</p>
+                                    </div>
+                                </div>
+                                <div class="flex items-start">
+                                    <div class="w-10 h-10 bg-primary-700/30 rounded-full flex items-center justify-center flex-shrink-0 mr-3">
+                                        <i class="fas fa-award text-primary-300"></i>
+                                    </div>
+                                    <div>
+                                        <div class="font-medium text-white">Portfolio Kegiatan</div>
+                                        <p class="text-sm text-gray-300">Dokumentasi prestasi untuk masa depan</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="mt-6">
+                                <a href="#" class="px-6 py-2 bg-primary-600 hover:bg-primary-700 text-white rounded-lg inline-block transition-colors">
+                                    Daftar Keanggotaan
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Annual Events Section -->
+        <section id="acara" class="py-24 bg-primary-900/50 backdrop-blur-md relative">
+            <div class="container mx-auto px-4">
+                <div class="text-center mb-16" data-aos="fade-up">
+                    <h2 class="text-3xl font-bold text-primary-300 mb-4">Acara Tahunan</h2>
+                    <p class="text-lg text-gray-300 max-w-3xl mx-auto">Berbagai kegiatan unggulan yang rutin diselenggarakan oleh REMAS AN-NUR sepanjang tahun.</p>
+                </div>
+
+                <!-- Timeline Events -->
+                <div class="relative">
+                    <!-- Timeline Line -->
+                    <div class="absolute left-1/2 transform -translate-x-1/2 h-full w-1 bg-primary-700/30"></div>
+                    
+                    <!-- Event 1 -->
+                    <div class="relative flex items-center justify-between mb-16" data-aos="fade-up">
+                        <div class="w-5/12 pr-8 text-right">
+                            <div class="bg-white/5 backdrop-blur-md rounded-2xl p-6 border border-white/10 shadow-lg">
+                                <div class="text-sm font-medium text-primary-400 mb-1">Januari</div>
+                                <h3 class="text-xl font-bold text-white mb-2">Milad REMAS AN-NUR</h3>
+                                <p class="text-gray-300">Perayaan hari jadi REMAS AN-NUR dengan berbagai rangkaian kegiatan seperti lomba, seminar, dan malam puncak.</p>
+                                <div class="mt-4 flex gap-2 justify-end">
+                                    <span class="px-3 py-1 bg-primary-900/50 text-primary-200 rounded-full text-xs">Semua Departemen</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="absolute left-1/2 transform -translate-x-1/2 w-12 h-12 bg-primary-600 rounded-full flex items-center justify-center z-10">
+                            <i class="fas fa-birthday-cake text-white"></i>
+                        </div>
+                        <div class="w-5/12 pl-8">
+                            <img src="assets/images/Milad-Remas.png" alt="Milad REMAS" class="w-full h-48 object-cover rounded-xl shadow-lg">
+                        </div>
+                    </div>
+                    
+                    <!-- Event 2 -->
+                    <div class="relative flex items-center justify-between mb-16" data-aos="fade-up" data-aos-delay="100">
+                        <div class="w-5/12 pr-8">
+                            <img src="assets/images/isra-miraj remas.png"alt="Isra Mi'raj" class="w-full h-48 object-cover rounded-xl shadow-lg">
+                        </div>
+                        <div class="absolute left-1/2 transform -translate-x-1/2 w-12 h-12 bg-primary-600 rounded-full flex items-center justify-center z-10">
+                            <i class="fas fa-moon text-white"></i>
+                        </div>
+                        <div class="w-5/12 pl-8 text-left">
+                            <div class="bg-white/5 backdrop-blur-md rounded-2xl p-6 border border-white/10 shadow-lg">
+                                <div class="text-sm font-medium text-primary-400 mb-1">Sesuai Kalender Hijriah</div>
+                                <h3 class="text-xl font-bold text-white mb-2">Peringatan Isra' Mi'raj</h3>
+                                <p class="text-gray-300">Peringatan Isra' Mi'raj Nabi Muhammad SAW dengan kajian khusus, ceramah agama, dan kegiatan edukasi.</p>
+                                <div class="mt-4 flex gap-2">
+                                    <span class="px-3 py-1 bg-primary-900/50 text-primary-200 rounded-full text-xs">Dep. Agama</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Event 3 -->
+                    <div class="relative flex items-center justify-between mb-16" data-aos="fade-up" data-aos-delay="200">
+                        <div class="w-5/12 pr-8 text-right">
+                            <div class="bg-white/5 backdrop-blur-md rounded-2xl p-6 border border-white/10 shadow-lg">
+                                <div class="text-sm font-medium text-primary-400 mb-1">Ramadhan</div>
+                                <h3 class="text-xl font-bold text-white mb-2">Ramadhan Camp</h3>
+                                <p class="text-gray-300">Program edukasi dan pembinaan bagi anak-anak dari TK sampai SMP kelas 9 di sekitar lingkungan perumahan GKA 1.</p>
+                                <div class="mt-4 flex gap-2 justify-end">
+                                    <span class="px-3 py-1 bg-primary-900/50 text-primary-200 rounded-full text-xs">Dep. Sosial</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="absolute left-1/2 transform -translate-x-1/2 w-12 h-12 bg-primary-600 rounded-full flex items-center justify-center z-10">
+                            <i class="fas fa-mosque text-white"></i>
+                        </div>
+                        <div class="w-5/12 pl-8">
+                            <img src="assets/images/Ramadhan.png" alt="Ramadhan Camp" class="w-full h-48 object-cover rounded-xl shadow-lg">
+                        </div>
+                    </div>
+                    
+                    <!-- Event 4 -->
+                    <div class="relative flex items-center justify-between mb-16" data-aos="fade-up" data-aos-delay="300">
+                        <div class="w-5/12 pr-8">
+                            <img src="assets/images/iduladha remas.png" alt="Idul Adha" class="w-full h-48 object-cover rounded-xl shadow-lg">
+                        </div>
+                        <div class="absolute left-1/2 transform -translate-x-1/2 w-12 h-12 bg-primary-600 rounded-full flex items-center justify-center z-10">
+                            <i class="fas fa-sheep text-white"></i>
+                        </div>
+                        <div class="w-5/12 pl-8 text-left">
+                            <div class="bg-white/5 backdrop-blur-md rounded-2xl p-6 border border-white/10 shadow-lg">
+                                <div class="text-sm font-medium text-primary-400 mb-1">Dzulhijjah</div>
+                                <h3 class="text-xl font-bold text-white mb-2">Idul Adha</h3>
+                                <p class="text-gray-300">Kegiatan penyembelihan hewan kurban dan pendistribusian daging kurban kepada masyarakat sekitar.</p>
+                                <div class="mt-4 flex gap-2">
+                                    <span class="px-3 py-1 bg-primary-900/50 text-primary-200 rounded-full text-xs">Dep. Seni & Olahraga</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Event 5 -->
+                    <div class="relative flex items-center justify-between mb-16" data-aos="fade-up" data-aos-delay="400">
+                        <div class="w-5/12 pr-8 text-right">
+                            <div class="bg-white/5 backdrop-blur-md rounded-2xl p-6 border border-white/10 shadow-lg">
+                                <div class="text-sm font-medium text-primary-400 mb-1">Oktober</div>
+                                <h3 class="text-xl font-bold text-white mb-2">Karnaval Kreativitas Islami</h3>
+                                <p class="text-gray-300">Event karnaval yang menampilkan berbagai kreativitas dan kesenian Islami dari anggota REMAS dan masyarakat umum.</p>
+                                <div class="mt-4 flex gap-2 justify-end">
+                                    <span class="px-3 py-1 bg-primary-900/50 text-primary-200 rounded-full text-xs">Dep. Kewirausahaan</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="absolute left-1/2 transform -translate-x-1/2 w-12 h-12 bg-primary-600 rounded-full flex items-center justify-center z-10">
+                            <i class="fas fa-palette text-white"></i>
+                        </div>
+                        <div class="w-5/12 pl-8">
+                            <img src="assets/images/kreativitas remas.png" alt="Karnaval Kreativitas" class="w-full h-48 object-cover rounded-xl shadow-lg">
+                        </div>
+                    </div>
+                    
+                    <!-- Event 6 -->
+                    <div class="relative flex items-center justify-between" data-aos="fade-up" data-aos-delay="500">
+                        <div class="w-5/12 pr-8">
+                            <img src="assets/images/maulid remas.png" alt="Maulid Nabi" class="w-full h-48 object-cover rounded-xl shadow-lg">
+                        </div>
+                        <div class="absolute left-1/2 transform -translate-x-1/2 w-12 h-12 bg-primary-600 rounded-full flex items-center justify-center z-10">
+                            <i class="fas fa-star-and-crescent text-white"></i>
+                        </div>
+                        <div class="w-5/12 pl-8 text-left">
+                            <div class="bg-white/5 backdrop-blur-md rounded-2xl p-6 border border-white/10 shadow-lg">
+                                <div class="text-sm font-medium text-primary-400 mb-1">Rabiul Awal</div>
+                                <h3 class="text-xl font-bold text-white mb-2">Maulid Nabi Muhammad</h3>
+                                <p class="text-gray-300">Peringatan kelahiran Nabi Muhammad SAW dengan berbagai kegiatan seperti shalawat, tausiyah, dan lomba-lomba.</p>
+                                <div class="mt-4 flex gap-2">
+                                    <span class="px-3 py-1 bg-primary-900/50 text-primary-200 rounded-full text-xs">Dep. Agama</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="text-center mt-20">
+                    <a href="#" class="inline-block px-8 py-3 bg-white/10 hover:bg-white/20 text-white rounded-full border border-white/20 transition-all shadow-lg hover:shadow-xl" data-aos="fade-up">
+                        Lihat Semua Jadwal Kegiatan
+                    </a>
+                </div>
+            </div>
+            
+            <!-- Background decorations -->
+            <div class="absolute top-0 left-0 w-full h-full overflow-hidden -z-10">
+                <div class="absolute top-40 right-[5%] w-72 h-72 bg-primary-700 rounded-full mix-blend-multiply filter blur-5xl opacity-10 animate-pulse-slow"></div>
+                <div class="absolute bottom-40 left-[5%] w-72 h-72 bg-primary-800 rounded-full mix-blend-multiply filter blur-5xl opacity-10 animate-pulse-slow" style="animation-delay: 1.5s;"></div>
+            </div>
+        </section>
+
+        <!-- Gallery Section -->
+        <section id="galeri" class="py-24 relative">
+            <div class="container mx-auto px-4">
+                <div class="text-center mb-16" data-aos="fade-up">
+                    <h2 class="text-3xl font-bold text-primary-300 mb-4">Galeri Kegiatan</h2>
+                    <p class="text-lg text-gray-300 max-w-3xl mx-auto">Dokumentasi berbagai kegiatan yang telah dilaksanakan oleh REMAS AN-NUR.</p>
+                </div>
+
+                <!-- Gallery Filter -->
+                <div class="flex flex-wrap justify-center gap-3 mb-10" data-aos="fade-up">
+                    <button class="gallery-filter px-5 py-2 bg-white/10 hover:bg-primary-600 text-white rounded-full border border-white/10 transition-all active" data-filter="all">Semua</button>
+                    <button class="gallery-filter px-5 py-2 bg-white/10 hover:bg-primary-600 text-white rounded-full border border-white/10 transition-all" data-filter="sosial">Kegiatan Sosial</button>
+                    <button class="gallery-filter px-5 py-2 bg-white/10 hover:bg-primary-600 text-white rounded-full border border-white/10 transition-all" data-filter="agama">Kegiatan Agama</button>
+                    <button class="gallery-filter px-5 py-2 bg-white/10 hover:bg-primary-600 text-white rounded-full border border-white/10 transition-all" data-filter="seni">Seni & Olahraga</button>
+                    <button class="gallery-filter px-5 py-2 bg-white/10 hover:bg-primary-600 text-white rounded-full border border-white/10 transition-all" data-filter="lainnya">Lainnya</button>
+                </div>
+
+                <!-- Gallery Grid -->
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-4" data-aos="fade-up">
+                    <!-- Gallery Item 1 -->
+                    <div class="gallery-item relative group overflow-hidden rounded-xl shadow-lg" data-category="sosial">
+                        <img src="assets/images/bakti-banner.jpg" alt="Bakti Sosial" class="w-full h-64 object-cover transition-transform duration-500 group-hover:scale-110">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6">
+                            <h3 class="text-white text-lg font-bold">Bakti Sosial</h3>
+                            <p class="text-gray-300 text-sm">Pembagian sembako untuk masyarakat sekitar</p>
+                        </div>
+                    </div>
+                    <!-- Gallery Item 2 -->
+                    <div class="gallery-item relative group overflow-hidden rounded-xl shadow-lg" data-category="agama">
+                        <img src="assets/images/kajian-banner.webp" alt="Kajian Rutin" class="w-full h-64 object-cover transition-transform duration-500 group-hover:scale-110">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6">
+                            <h3 class="text-white text-lg font-bold">Kajian Rutin</h3>
+                            <p class="text-gray-300 text-sm">Kajian mingguan dengan tema "Pemuda Muslim Abad 21"</p>
+                        </div>
+                    </div>
+                    <!-- Gallery Item 3 -->
+                    <div class="gallery-item relative group overflow-hidden rounded-xl shadow-lg" data-category="seni">
+                        <img src="assets/images/banjari-banner.jpg" alt="Latihan Banjari" class="w-full h-64 object-cover transition-transform duration-500 group-hover:scale-110">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6">
+                            <h3 class="text-white text-lg font-bold">Latihan Banjari</h3>
+                            <p class="text-gray-300 text-sm">Persiapan penampilan grup hadrah di acara Maulid Nabi</p>
+                        </div>
+                    </div>
+                    <!-- Gallery Item 4 -->
+                    <div class="gallery-item relative group overflow-hidden rounded-xl shadow-lg" data-category="lainnya">
+                        <img src="assets/images/rapat-banner.jpg" alt="Rapat Pengurus" class="w-full h-64 object-cover transition-transform duration-500 group-hover:scale-110">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6">
+                            <h3 class="text-white text-lg font-bold">Rapat Pengurus</h3>
+                            <p class="text-gray-300 text-sm">Perencanaan program kerja tahunan REMAS AN-NUR</p>
+                        </div>
+                    </div>
+                    <!-- Gallery Item 5 -->
+                    <div class="gallery-item relative group overflow-hidden rounded-xl shadow-lg" data-category="sosial">
+                        <img src="assets/images/santunan-banner.jpg" alt="Santunan Yatim" class="w-full h-64 object-cover transition-transform duration-500 group-hover:scale-110">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6">
+                            <h3 class="text-white text-lg font-bold">Santunan Yatim</h3>
+                            <p class="text-gray-300 text-sm">Kunjungan dan pemberian santunan ke panti asuhan</p>
+                        </div>
+                    </div>
+                    <!-- Gallery Item 6 -->
+                    <div class="gallery-item relative group overflow-hidden rounded-xl shadow-lg" data-category="seni">
+                        <img src="assets/images/futsal-banner.jpg" alt="Futsal Bersama" class="w-full h-64 object-cover transition-transform duration-500 group-hover:scale-110">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6">
+                            <h3 class="text-white text-lg font-bold">Futsal Bersama</h3>
+                            <p class="text-gray-300 text-sm">Kegiatan olahraga rutin untuk menjaga kebugaran</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="text-center mt-12">
+                    <a href="#" class="inline-block px-8 py-3 bg-primary-600 hover:bg-primary-700 text-white rounded-full shadow-lg hover:shadow-primary-600/30 transition-all" data-aos="fade-up">
+                        Lihat Galeri Lengkap
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="kontak" class="py-24 bg-primary-900/50 backdrop-blur-md relative">
+            <div class="container mx-auto px-4">
+                <div class="text-center mb-16" data-aos="fade-up">
+                    <h2 class="text-3xl font-bold text-primary-300 mb-4">Hubungi Kami</h2>
+                    <p class="text-lg text-gray-300 max-w-3xl mx-auto">Jangan ragu untuk menghubungi kami jika Anda memiliki pertanyaan atau ingin bergabung dengan REMAS AN-NUR.</p>
+                </div>
+
+                <div class="flex flex-col lg:flex-row gap-10">
+                    <div class="lg:w-1/2" data-aos="fade-right">
+                        <div class="backdrop-blur-md bg-white/5 rounded-2xl p-8 border border-white/10 shadow-lg h-full">
+                            <h3 class="text-2xl font-bold text-white mb-6">Informasi Kontak</h3>
+                            
+                            <div class="space-y-6">
+                                <div class="flex items-start gap-4">
+                                    <div class="w-12 h-12 bg-primary-700/30 rounded-xl flex items-center justify-center flex-shrink-0">
+                                        <i class="fas fa-map-marker-alt text-xl text-primary-300"></i>
+                                    </div>
+                                    <div>
+                                        <h4 class="text-lg font-semibold text-white">Alamat</h4>
+                                        <p class="text-gray-300">Masjid AN-NUR, Perumahan Griya Kebon Agung 1, Kota Sidoarjo, Jawa Timur</p>
+                                    </div>
+                                </div>
+                                
+                                <div class="flex items-start gap-4">
+                                    <div class="w-12 h-12 bg-primary-700/30 rounded-xl flex items-center justify-center flex-shrink-0">
+                                        <i class="fas fa-phone-alt text-xl text-primary-300"></i>
+                                    </div>
+                                    <div>
+                                        <h4 class="text-lg font-semibold text-white">Telepon</h4>
+                                        <p class="text-gray-300">0857-0721-1646</p>
+                                    </div>
+                                </div>
+                                
+                                <div class="flex items-start gap-4">
+                                    <div class="w-12 h-12 bg-primary-700/30 rounded-xl flex items-center justify-center flex-shrink-0">
+                                        <i class="fas fa-envelope text-xl text-primary-300"></i>
+                                    </div>
+                                    <div>
+                                        <h4 class="text-lg font-semibold text-white">Email</h4>
+                                        <p class="text-gray-300">remasannurgka@gmail.com</p>
+                                    </div>
+                                </div>
+                                
+                                <div class="flex items-start gap-4">
+                                    <div class="w-12 h-12 bg-primary-700/30 rounded-xl flex items-center justify-center flex-shrink-0">
+                                        <i class="fas fa-clock text-xl text-primary-300"></i>
+                                    </div>
+                                    <div>
+                                        <h4 class="text-lg font-semibold text-white">Jam Operasional</h4>
+                                        <p class="text-gray-300">Senin - Jumat: 16.00 - 21.00 WIB</p>
+                                        <p class="text-gray-300">Sabtu - Minggu: 09.00 - 21.00 WIB</p>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="mt-8">
+                                <h4 class="text-lg font-semibold text-white mb-4">Ikuti Kami</h4>
+                                <div class="flex gap-3">
+                                    <a href="https://instagram.com/ofcremasgka1_" target="_blank" class="w-12 h-12 bg-primary-700/30 rounded-full flex items-center justify-center hover:bg-primary-600/50 transition-colors">
+                                        <i class="fab fa-instagram text-xl text-primary-300"></i>
+                                    </a>
+                                    <a href="#" class="w-12 h-12 bg-primary-700/30 rounded-full flex items-center justify-center hover:bg-primary-600/50 transition-colors">
+                                        <i class="fab fa-facebook text-xl text-primary-300"></i>
+                                    </a>
+                                    <a href="#" class="w-12 h-12 bg-primary-700/30 rounded-full flex items-center justify-center hover:bg-primary-600/50 transition-colors">
+                                        <i class="fab fa-youtube text-xl text-primary-300"></i>
+                                    </a>
+                                    <a href="#" class="w-12 h-12 bg-primary-700/30 rounded-full flex items-center justify-center hover:bg-primary-600/50 transition-colors">
+                                        <i class="fab fa-tiktok text-xl text-primary-300"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="lg:w-1/2" data-aos="fade-left">
+                        <div class="backdrop-blur-md bg-white/5 rounded-2xl overflow-hidden border border-white/10 shadow-lg h-full flex flex-col">
+                            <div class="p-8">
+                                <h3 class="text-2xl font-bold text-white mb-6">Lokasi Kami</h3>
+                                <p class="text-gray-300 mb-6">Temukan kami di Perumahan Griya Kebon Agung 1, Sidoarjo.</p>
+                            </div>
+                            <div class="flex-grow overflow-hidden">
+                                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3956.4179851600215!2d112.67356357574546!3d-7.418906873073706!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2dd7e3ce98298099%3A0x7944c29f09d413cc!2sPerum%20Griya%20Kebon%20Agung%201!5e0!3m2!1sen!2sid!4v1755417312710!5m2!1sen!2sid" width="100%" height="100%" style="border:0; min-height:300px;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Contact Form -->
+                <div class="mt-16" data-aos="fade-up">
+                    <div class="backdrop-blur-md bg-white/5 rounded-2xl p-8 border border-white/10 shadow-lg">
+                        <h3 class="text-2xl font-bold text-white mb-6">Kirim Pesan</h3>
+                        
+                        <form>
+                            <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
+                                <div>
+                                    <label for="name" class="block text-white mb-2">Nama Lengkap</label>
+                                    <input type="text" id="name" class="w-full px-4 py-3 bg-white/10 border border-white/20 rounded-lg focus:outline-none focus:border-primary-500 text-white" placeholder="Masukkan nama Anda">
+                                </div>
+                                <div>
+                                    <label for="email" class="block text-white mb-2">Email</label>
+                                    <input type="email" id="email" class="w-full px-4 py-3 bg-white/10 border border-white/20 rounded-lg focus:outline-none focus:border-primary-500 text-white" placeholder="Masukkan email Anda">
+                                </div>
+                                <div>
+                                    <label for="phone" class="block text-white mb-2">Nomor Telepon</label>
+                                    <input type="tel" id="phone" class="w-full px-4 py-3 bg-white/10 border border-white/20 rounded-lg focus:outline-none focus:border-primary-500 text-white" placeholder="Masukkan nomor telepon">
+                                </div>
+                                <div>
+                                    <label for="subject" class="block text-white mb-2">Subjek</label>
+                                    <input type="text" id="subject" class="w-full px-4 py-3 bg-white/10 border border-white/20 rounded-lg focus:outline-none focus:border-primary-500 text-white" placeholder="Masukkan subjek pesan">
+                                </div>
+                            </div>
+                            
+                            <div class="mb-6">
+                                <label for="message" class="block text-white mb-2">Pesan</label>
+                                <textarea id="message" rows="5" class="w-full px-4 py-3 bg-white/10 border border-white/20 rounded-lg focus:outline-none focus:border-primary-500 text-white" placeholder="Tulis pesan Anda disini..."></textarea>
+                            </div>
+                            
+                            <button type="submit" class="px-8 py-3 bg-primary-600 hover:bg-primary-700 text-white rounded-lg shadow-lg hover:shadow-primary-600/30 transition-all">
+                                Kirim Pesan
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Background decorations -->
+            <div class="absolute top-0 left-0 w-full h-full overflow-hidden -z-10">
+                <div class="absolute top-20 right-[10%] w-80 h-80 bg-primary-700 rounded-full mix-blend-multiply filter blur-5xl opacity-10 animate-pulse-slow"></div>
+                <div class="absolute bottom-20 left-[10%] w-80 h-80 bg-primary-800 rounded-full mix-blend-multiply filter blur-5xl opacity-10 animate-pulse-slow" style="animation-delay: 1s;"></div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-primary-950 border-t border-white/10">
+        <div class="container mx-auto px-4 py-16">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10">
+                <div>
+                    <div class="flex items-center space-x-3 mb-6">
+                        <div class="w-12 h-12 rounded-full bg-white/10 backdrop-blur-md flex items-center justify-center">
+                            <img src="assets/images/logo.png" alt="Logo REMAS AN-NUR" class="w-10 h-10 object-contain">
+                        </div>
+                        <div class="text-left">
+                            <div class="text-lg font-bold text-white">REMAS AN-NUR</div>
+                            <div class="text-xs text-primary-300">Remaja Masjid GKA 1</div>
+                        </div>
+                    </div>
+                    <p class="text-gray-400 mb-6">Wadah kreativitas dan pembinaan generasi muda muslim yang berilmu, berakhlak, dan berkontribusi untuk umat dan masyarakat.</p>
+                    <div class="flex gap-3">
+                        <a href="https://instagram.com/ofcremasgka1_" target="_blank" class="w-10 h-10 bg-white/5 rounded-full flex items-center justify-center hover:bg-primary-800 transition-colors">
+                            <i class="fab fa-instagram text-primary-300"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-white/5 rounded-full flex items-center justify-center hover:bg-primary-800 transition-colors">
+                            <i class="fab fa-facebook text-primary-300"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-white/5 rounded-full flex items-center justify-center hover:bg-primary-800 transition-colors">
+                            <i class="fab fa-youtube text-primary-300"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-white/5 rounded-full flex items-center justify-center hover:bg-primary-800 transition-colors">
+                            <i class="fab fa-tiktok text-primary-300"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div>
+                    <h4 class="text-lg font-bold text-white mb-6">Navigasi</h4>
+                    <ul class="space-y-3">
+                        <li><a href="#beranda" class="text-gray-400 hover:text-primary-300 transition-colors">Beranda</a></li>
+                        <li><a href="#tentang" class="text-gray-400 hover:text-primary-300 transition-colors">Tentang Kami</a></li>
+                        <li><a href="#departemen" class="text-gray-400 hover:text-primary-300 transition-colors">Departemen</a></li>
+                        <li><a href="#acara" class="text-gray-400 hover:text-primary-300 transition-colors">Acara</a></li>
+                        <li><a href="#galeri" class="text-gray-400 hover:text-primary-300 transition-colors">Galeri</a></li>
+                        <li><a href="#kontak" class="text-gray-400 hover:text-primary-300 transition-colors">Kontak</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="text-lg font-bold text-white mb-6">Departemen</h4>
+                    <ul class="space-y-3">
+                        <li><a href="departemen/sosial.html" class="text-gray-400 hover:text-primary-300 transition-colors">Departemen Sosial</a></li>
+                        <li><a href="departemen/agama.html" class="text-gray-400 hover:text-primary-300 transition-colors">Departemen Agama</a></li>
+                        <li><a href="departemen/kominfo.html" class="text-gray-400 hover:text-primary-300 transition-colors">Departemen Kominfo</a></li>
+                        <li><a href="departemen/kwu.html" class="text-gray-400 hover:text-primary-300 transition-colors">Departemen Kewirausahaan</a></li>
+                        <li><a href="departemen/senibudaya.html" class="text-gray-400 hover:text-primary-300 transition-colors">Departemen Seni & Olahraga</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="text-lg font-bold text-white mb-6">Kontak</h4>
+                    <ul class="space-y-4">
+                        <li class="flex items-start">
+                            <i class="fas fa-map-marker-alt text-primary-300 mt-1 mr-3"></i>
+                            <span class="text-gray-400">Masjid AN-NUR, Perumahan Griya Kebon Agung 1, Sidoarjo</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-phone-alt text-primary-300 mt-1 mr-3"></i>
+                            <span class="text-gray-400">0857-0721-1646</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-envelope text-primary-300 mt-1 mr-3"></i>
+                            <span class="text-gray-400">remasannurgka@gmail.com</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fab fa-instagram text-primary-300 mt-1 mr-3"></i>
+                            <span class="text-gray-400">@ofcremasgka1_</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-white/10 mt-12 pt-8 text-center">
+                <p class="text-gray-500">&copy; 2025 REMAS AN-NUR GKA 1. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="back-to-top" class="fixed bottom-6 right-6 w-12 h-12 bg-primary-600 text-white rounded-full flex items-center justify-center shadow-lg hover:bg-primary-700 transition-all opacity-0 invisible z-50">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
